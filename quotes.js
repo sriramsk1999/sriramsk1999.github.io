@@ -12,8 +12,23 @@
     ["Talent is something you make bloom, instinct is something you polish.", "Oikawa Tōru, <em>Haikyū!!</em>"],
     ["We work in the dark—we do what we can—we give what we have. Our doubt is our passion, and our passion is our task. The rest is the madness of art.", "Henry James, “The Middle Years”"],
     ["In fearful day, in raging night, <br>With strong hearts full, our souls ignite, <br>When all seems lost in the War of Light, <br>Look to the stars, for hope burns bright!", "Blue Lantern Oath"],
-    ["If I am not for myself, who will be for me? <br>And if I am only for myself, what am I? <br>And if not now, when?", "Hillel the Elder, Pirkei Avot 1:14"]
+    ["If I am not for myself, who will be for me? <br>And if I am only for myself, what am I? <br>And if not now, when?", "Hillel the Elder, Pirkei Avot 1:14"],
+    ["There, peeping among the cloud-wrack above a dark tor high up in the mountains, Sam saw a white star twinkle for a while. The beauty of it smote his heart, as he looked up out of the forsaken land, and hope returned to him. For like a shaft, clear and cold, the thought pierced him that in the end the Shadow was only a small and passing thing: there was light and high beauty for ever beyond its reach.", "J.R.R. Tolkien, <em>The Return of the King</em>"],
+    [parallel("es",
+      "Caminante, son tus huellas<br>el camino, y nada más;<br>caminante, no hay camino:<br>se hace camino al andar.<br>Al andar se hace camino,<br>y al volver la vista atrás<br>se ve la senda que nunca<br>se ha de volver a pisar.<br>Caminante, no hay camino,<br>sino estelas en la mar.",
+      "Wayfarer, your footprints<br>are the way, and nothing more;<br>wayfarer, there is no way:<br>the way is made by walking.<br>By walking the way is made,<br>and turning to look back<br>you see the path that never<br>will be trodden again.<br>Wayfarer, there is no way,<br>only wakes upon the sea."),
+      "Antonio Machado, “Proverbios y cantares” XXIX"]
   ];
+
+  // A line-for-line translated poem: original and translation as two columns
+  // where the box has room, translation alone where it doesn't (see
+  // .quote-box__parallel). Both must have the same number of <br>-separated lines.
+  function parallel(lang, original, translation) {
+    return '<div class="quote-box__parallel">' +
+      '<div class="quote-box__original" lang="' + lang + '">' + original + "</div>" +
+      "<div>" + translation + "</div>" +
+      "</div>";
+  }
 
   function init() {
     var container = document.getElementById("quote-widget");

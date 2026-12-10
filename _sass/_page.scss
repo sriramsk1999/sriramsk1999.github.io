@@ -282,6 +282,20 @@
     color: $dark-gray;
   }
 
+  /* original + translation of a poem (quotes.js parallel()). Stacked, a 10-line
+     poem is 21 lines sitting above the bio, so: two columns when the box can
+     hold both, and just the translation when it can't. */
+  container-type: inline-size;
+
+  &__parallel {
+    display: flex;
+    gap: 4em;
+  }
+
+  &__original {
+    display: none;
+  }
+
   &__refresh {
     position: absolute;
     top: 0.7em;
@@ -307,6 +321,12 @@
     &:active {
       transform: rotate(360deg);
     }
+  }
+}
+
+@container (min-width: 34em) {
+  .quote-box__original {
+    display: block;
   }
 }
 

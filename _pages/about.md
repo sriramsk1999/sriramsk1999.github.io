@@ -22,7 +22,7 @@ Feel free to [**email me**](mailto:sskrishn@cs.cmu.edu)! :wave: I'm happy to cha
 News
 ======
 
-- **[Sep 2026]** - 3 papers accepted at CoRL 2026:
+- **[Sep 2026]** - 3 papers at CoRL 2026:
   - [**From Grasps to Dexterity: Large-Scale Grasp Pretraining for Dexterous Manipulation**](https://yingyuan0414.github.io/grasp2dexterity/)
   - [**H2RBench: A Real-to-Sim Benchmark for Evaluating Human-to-Robot Transfer**](https://davidz2851.github.io/h2rbench.github.io/)
   - [**An Empirical Study on What Matters for Viewpoint-Generalizable Policies in Visual Imitation Learning**](https://vgp-sim2real.github.io/), as a :zap: lightning talk at the [SimBench2Real workshop](https://corl2026-realworld-robot-learning.github.io/)
