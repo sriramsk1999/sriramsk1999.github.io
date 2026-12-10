@@ -159,10 +159,23 @@
   "https://docs.mathjax.org/en/latest/": {
     "title": "MathJax Documentation — MathJax 4.0 documentation"
   },
+  "https://doi.org/10.1364/JOSAA.28.002436": {
+    "title": "Importance sampling the Rayleigh phase function",
+    "description": "Rayleigh scattering is used frequently in Monte Carlo simulation of multiple scattering. The Rayleigh phase function is quite simple, and one might expect that it should be simple to importance sample it efficiently. However, there seems to be no one good way of sampling it in the literature. This p",
+    "favicon": "https://doi.org/favicon.ico?v=2"
+  },
   "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Quality_of_life_indicators_-_measuring_quality_of_life": {
     "title": "<span class=\"mw-page-title-main\">Quality of life indicators - measuring quality of life</span>",
     "description": "description",
     "favicon": "https://ec.europa.eu/eurostat/statistics-explained/se/skins/Statexprevamp/ressources/media/favicon.ico"
+  },
+  "https://en.wikipedia.org/wiki/Beer%E2%80%93Lambert_law": {
+    "title": "Beer–Lambert law - Wikipedia",
+    "favicon": "https://en.wikipedia.org/static/favicon/wikipedia.ico"
+  },
+  "https://en.wikipedia.org/wiki/Caustic_%28optics%29": {
+    "title": "Caustic (optics) - Wikipedia",
+    "favicon": "https://en.wikipedia.org/static/favicon/wikipedia.ico"
   },
   "https://en.wikipedia.org/wiki/Code-switching": {
     "title": "Code-switching - Wikipedia",
@@ -182,6 +195,14 @@
   },
   "https://en.wikipedia.org/wiki/Quality-adjusted_life_year": {
     "title": "Quality-adjusted life year - Wikipedia",
+    "favicon": "https://en.wikipedia.org/static/favicon/wikipedia.ico"
+  },
+  "https://en.wikipedia.org/wiki/Rayleigh_scattering": {
+    "title": "Rayleigh scattering - Wikipedia",
+    "favicon": "https://en.wikipedia.org/static/favicon/wikipedia.ico"
+  },
+  "https://en.wikipedia.org/wiki/Self-Portrait_in_a_Straw_Hat": {
+    "title": "Self-Portrait in a Straw Hat - Wikipedia",
     "favicon": "https://en.wikipedia.org/static/favicon/wikipedia.ico"
   },
   "https://en.wikipedia.org/wiki/Tower_of_Babel": {
@@ -281,6 +302,9 @@
     "description": "[CoRL 2026] H2RBench: A Real-to-Sim Benchmark for Evaluating Human-to-Robot Transfer - xiaochy/H2RBench",
     "favicon": "https://github.githubassets.com/favicons/favicon.svg"
   },
+  "https://graphics.stanford.edu/papers/veach_thesis/": {
+    "title": "Robust Monte Carlo Methods for Light Transport Simulation"
+  },
   "https://gutenberg.org/": {
     "title": "Project Gutenberg",
     "description": "Project Gutenberg is a library of free eBooks.",
@@ -299,6 +323,11 @@
     "title": "ZoeDepth - a Hugging Face Space by shariqfarooq",
     "description": "Upload a photo or a 360° panorama, and the app computes a detailed metric depth map and builds a 3‑D view of the scene. You receive a grayscale depth image together with an interactive 3‑D visualiz..."
   },
+  "https://imaging.cs.cmu.edu/15-468/": {
+    "title": "15-468, 15-668, 15-868 Physics-based rendering, Spring 2026",
+    "description": "Physics-based rendering course at Carnegie Mellon University",
+    "favicon": "https://imaging.cs.cmu.edu/shared/favicon.png"
+  },
   "https://indicnlp.ai4bharat.org/home/": {
     "title": "IndicNLP | AI4Bharat IndicNLP",
     "description": "IndicNLP",
@@ -313,6 +342,11 @@
     "title": "Markdown Options",
     "description": "The various Markdown renderers supported by Jekyll sometimes have extra options available.",
     "favicon": "https://jekyllrb.com/favicon.ico"
+  },
+  "https://knarkowicz.wordpress.com/2016/01/06/aces-filmic-tone-mapping-curve/": {
+    "title": "ACES Filmic Tone Mapping Curve",
+    "description": "Careful mapping of HDR values to LDR is an important part of a modern game rendering pipeline. One of the goals of our new renderer was to replace Reinhard‘s tone mapping curve with some kind of a …",
+    "favicon": "https://s1.wp.com/i/favicon.ico?m=1713425267i"
   },
   "https://kramdown.gettalong.org/index.html": {
     "title": "Home | kramdown",
@@ -520,6 +554,9 @@
     "title": "Machine Test Scoring | Center for Assessment",
     "description": "Machine test scoring isn't going away. We examine how educators can ensure it will measure up to human raters - and whether it even should.",
     "favicon": "https://www.nciea.org/wp-content/themes/center-for-assessment/favicon.ico"
+  },
+  "https://www.openimagedenoise.org/": {
+    "title": "Intel® Open Image Denoise"
   },
   "https://www.planetary.org/worlds/pale-blue-dot": {
     "title": "A Pale Blue Dot",

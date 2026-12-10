@@ -1,0 +1,168 @@
+/* ==========================================================================
+   Interactive figures: image comparison sliders (assets/js/compare.js) and
+   the three.js scene viewer (assets/js/elisabeth-scene.js)
+   ========================================================================== */
+
+.compare {
+  position: relative;
+  width: 100%;
+  margin-bottom: 1em;
+  overflow: hidden;
+  border-radius: $border-radius;
+  touch-action: pan-y; /* horizontal drags move the divider, vertical ones still scroll */
+  user-select: none;
+  -webkit-user-select: none;
+
+  &.compare--ready {
+    cursor: ew-resize;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    margin: 0;
+    border-radius: 0;
+    pointer-events: none;
+  }
+}
+
+.compare__layer {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+
+  &.compare__layer--base {
+    position: relative;
+  }
+}
+
+.compare__label {
+  position: absolute;
+  top: 0.5em;
+  padding: 0.1em 0.45em;
+  font-family: $sans-serif;
+  font-size: $type-size-7;
+  line-height: 1.4;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 3px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.compare__handle {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  margin-left: -1px;
+  background: #fff;
+  box-shadow: 0 0 3px rgba(0, 0, 0, 0.6);
+  outline: none;
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 22px;
+    height: 22px;
+    transform: translate(-50%, -50%);
+    border: 2px solid #fff;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.55);
+    box-shadow: 0 0 3px rgba(0, 0, 0, 0.6);
+  }
+
+  &:focus-visible::after {
+    background: #fff;
+  }
+}
+
+.scene-viewer {
+  position: relative;
+  width: 100%;
+  margin-bottom: 1em;
+  overflow: hidden;
+  border-radius: $border-radius;
+  background: #0f1424;
+
+  canvas {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    cursor: grab;
+    touch-action: none;
+
+    &:active {
+      cursor: grabbing;
+    }
+  }
+}
+
+.scene-viewer__status {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  aspect-ratio: 16 / 9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1em;
+  font-family: $sans-serif;
+  font-size: $type-size-6;
+  color: #ccc;
+  text-align: center;
+  pointer-events: none;
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.scene-viewer__controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4em 0.8em;
+  padding: 0.5em 0.75em;
+  font-family: $sans-serif;
+  font-size: $type-size-6;
+  color: #ddd;
+  background: #1b2133;
+
+  label {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    gap: 0.6em;
+    min-width: 14em;
+    margin: 0;
+    color: #fff; /* the theme's forms.scss gives labels the dark body text colour */
+  }
+
+  input[type="range"] {
+    flex: 1;
+    min-width: 6em;
+    margin: 0;
+  }
+
+  output {
+    min-width: 2.5em;
+    color: #fff;
+    font-variant-numeric: tabular-nums;
+  }
+
+  button {
+    padding: 0.15em 0.7em;
+    font: inherit;
+    color: #ddd;
+    background: transparent;
+    border: 1px solid #556;
+    border-radius: 3px;
+    cursor: pointer;
+  }
+}
