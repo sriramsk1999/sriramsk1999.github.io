@@ -15,6 +15,10 @@ My entry for the rendering competition in CMU's 15-668 (Physics-Based Rendering)
   <figcaption>“Élisabeth at 6 o’clock”. As the sun sets, its light turns red on the way through the atmosphere and the beam sweeps across the room, through the wine on the table, until the portrait on the wall is lit by sunlight bouncing off the mirror on the left.</figcaption>
 </figure>
 
+> Stand by the grey stone when the thrush knocks, and the setting sun with the last light of Durin's Day will shine upon the key-hole.
+>
+> -J.R.R. Tolkien, *The Hobbit*
+
 ## The setup
 
 I took [15-668: Physics-Based Rendering](https://imaging.cs.cmu.edu/15-468/) in the spring of this year and won the Art Award for its rendering competition! For the project, I extended the course's renderer with 3 features in service of the above vision:
@@ -240,8 +244,4 @@ The animation is 30 frames at 1280×720 with 16384 samples per pixel, rendered o
 
 ## The Next Rendering Competition (?)
 
-I very much enjoyed the course and shooting for the art award in this competition, and thoroughly recommend the course to anyone interested in graphics! 
-
-> Stand by the grey stone when the thrush knocks, and the setting sun with the last light of Durin's Day will shine upon the key-hole.
->
-> -J.R.R. Tolkien, *The Hobbit*
+I very much enjoyed the course and shooting for the art award in this competition, and thoroughly recommend the course to anyone interested in graphics!
