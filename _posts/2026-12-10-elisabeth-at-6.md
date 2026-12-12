@@ -19,9 +19,9 @@ My entry for the rendering competition in CMU's 15-668 (Physics-Based Rendering)
 >
 > -J.R.R. Tolkien, *The Hobbit*
 
-## The setup
+## The Setup
 
-I took [15-668: Physics-Based Rendering](https://imaging.cs.cmu.edu/15-468/) in the spring of this year and won the Art Award for its rendering competition! For the project, I extended the course's renderer with 3 features in service of the above vision:
+I took [15-668: Physics-Based Rendering](https://imaging.cs.cmu.edu/15-468/) in the spring of this year and won the Art Award for its rendering competition! For the project, I extended the course's renderer (built on DIRT, the Dartmouth Introductory Ray Tracer) with three features in service of the above vision:
 
 - **Chromatic media**: volumes that treat different spectra of light differently.
 - **Rayleigh scattering**: the phase function behind what makes the sky blue and sunsets red.
@@ -136,7 +136,7 @@ I verified the sampler by drawing $10^5$ samples and comparing density on the an
 
 ### An atmosphere in a box
 
-The Rayleigh atmosphere outside the window has to satisfy a few requirements: the sun (modeled as a `DiffuseQuad`) should be sufficiently distant for light to scatter through the atmosphere, should be sufficiently large as to be reachable by some sampled paths so that PSSMLT can mutate around them, but also small enough that sharp sunbeams are visible. I tuned the sun's size, the intensity of its emitted light and its distance from the room, and correspondingly modified the atmosphere's parameters to showcase both scattering and caustics.
+The Rayleigh atmosphere outside the window has to satisfy a few requirements: the "sun" (modeled as a `DiffuseQuad`) should be sufficiently distant for light to scatter through the atmosphere, should be sufficiently large as to be reachable by some sampled paths so that PSSMLT can mutate around them, but also small enough that sharp sunbeams are visible. I tuned the sun's size, the intensity of its emitted light and its distance from the room, and correspondingly modified the atmosphere's parameters to showcase both scattering and caustics.
 
 I use a thin atmosphere ($$\sigma_s \approx [3.5, 6, 11] \times 10^{-4}$$, dimmer in red, brighter in blue) but enclose it in a large slab so that low-elevation rays travel several thousand units before exiting. Skylight brightness scales with density, so a thin atmosphere gives both dim skylight and redshift. The table below shows the approximate horizontal path length through the atmosphere at 4 sun elevations, and the qualitative colour of the transmitted beam.
 
