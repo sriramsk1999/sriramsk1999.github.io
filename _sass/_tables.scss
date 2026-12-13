@@ -36,3 +36,15 @@ td {
 tr, td, th {
   vertical-align: middle;
 }
+
+/* Results tables in posts: a row is tinted by the mark in it,
+   <span class="admit">✔</span> or <span class="reject">✘</span> */
+.page__content tr:has(.admit) {
+  --link-underline-background-color: #{mix($success-color, #fff, 20%)};
+  background-color: var(--link-underline-background-color);
+}
+
+.page__content tr:has(.reject) {
+  --link-underline-background-color: #{mix($danger-color, #fff, 15%)};
+  background-color: var(--link-underline-background-color);
+}

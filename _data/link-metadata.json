@@ -193,6 +193,10 @@
     "title": "Maslow's hierarchy of needs - Wikipedia",
     "favicon": "https://en.wikipedia.org/static/favicon/wikipedia.ico"
   },
+  "https://en.wikipedia.org/wiki/Purple_prose": {
+    "title": "Purple prose - Wikipedia",
+    "favicon": "https://en.wikipedia.org/static/favicon/wikipedia.ico"
+  },
   "https://en.wikipedia.org/wiki/Quality-adjusted_life_year": {
     "title": "Quality-adjusted life year - Wikipedia",
     "favicon": "https://en.wikipedia.org/static/favicon/wikipedia.ico"
@@ -481,6 +485,9 @@
     "title": "Akshaya Patra-NGO in India Supporting Food & Education of Children",
     "description": "Akshaya Patra is an NGO in India that has dedicated 25 years towards feeding nutritious meals to school children studying in Government & Government-aided schools.",
     "favicon": "https://www.akshayapatra.org/includes/asset/image/sky_favicon.ico"
+  },
+  "https://www.codusoperandi.com/posts/increasing-your-luck-surface-area": {
+    "title": "Codus Operandi"
   },
   "https://www.effectivealtruism.org/": {
     "title": "Effective Altruism | Find the best ways to help others",

@@ -57,6 +57,9 @@ types), `build/` (Hakyll build, e.g. `LinkArchive.hs`, `Annotation/Arxiv.hs`).
     `ui.allPointerCapabilities` 1 in the profile's `user.js`, then dispatch clicks
     from the iframe harness. Use a *fresh* profile after rebuilding — a reused one
     served a stale cached `popovers.js` and made a working fix look broken.
+    "Fresh" means a new empty dir holding only `user.js` + `chrome/`: a *copy* of a
+    used profile brings its `cache2/` along and serves the same stale JS (hit again
+    with `main.min.js`).
 - `jekyll serve --incremental` (how the user runs it) does **not** regenerate pages
   when `_data/*.json` changes. Every page embeds the popover data inline, so new
   hover metadata looks "broken" until the server is restarted — this was reported
@@ -154,6 +157,13 @@ recorded as embeddable and the popover shows that error page until the site retu
   real Firefox bug: a floated `::first-letter` combined with `::first-line`
   mis-computes the line box and produced a visible blank gap after the first
   linked phrase on the About page. Don't go back to `::first-line` for this.
+- **FitVids grabs every `<object>`** (Minimal Mistakes runs it from
+  `assets/js/_main.js`; its defaults are video iframes *plus* `object`). It sets the
+  height from the element's size at load, so a PDF embed inside a closed `<details>`
+  measured 0×0 and was collapsed to zero height for good. It's now called with
+  `ignore: ".pdf-embed"`. `main.min.js` is what pages load, and `node_modules` isn't
+  installed, so that one-line change was made by hand in both `_main.js` and
+  `main.min.js` — keep them in step if either is touched.
 - Single-post pages (`_layouts/single.html`) do **not** show a Tags footer,
   Previous/Next pagination, or a "You May Also Enjoy" related-posts grid —
   removed per request. Don't re-add without being asked.

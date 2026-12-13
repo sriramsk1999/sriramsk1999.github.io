@@ -1,6 +1,6 @@
 /* ==========================================================================
-   Interactive figures: image comparison sliders (assets/js/compare.js) and
-   the three.js scene viewer (assets/js/elisabeth-scene.js)
+   Interactive figures: image comparison sliders (assets/js/compare.js),
+   the three.js scene viewer (assets/js/elisabeth-scene.js), collapsibles
    ========================================================================== */
 
 .compare {
@@ -166,3 +166,71 @@
     cursor: pointer;
   }
 }
+
+/* Collapsible blocks in posts (<details markdown="1"><summary>…</summary>…) */
+.page__content details {
+  margin: 0 0 1.5em;
+
+  > summary {
+    font-family: $sans-serif;
+    font-size: $type-size-6;
+    color: $dark-gray;
+    cursor: pointer;
+    user-select: none;
+
+    &:hover {
+      color: $text-color;
+    }
+  }
+
+  &[open] {
+    padding-left: 1em;
+    border-left: 2px solid $border-color;
+
+    > summary {
+      margin-bottom: 1em;
+      margin-left: -1em;
+      padding-left: 1em;
+    }
+  }
+}
+
+/* A meme image, centred and kept small (its captions are part of the image) */
+.page__content img.meme {
+  display: block;
+  width: 100%;
+  max-width: 440px;
+  margin: 0 auto;
+}
+
+/* A poem with its translation side by side (stacked on phones) */
+.poem-parallel__columns {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1em;
+
+  @include breakpoint($small) {
+    grid-template-columns: 1fr 1fr;
+    gap: 2em;
+  }
+
+  p {
+    margin: 0;
+  }
+}
+
+.poem-parallel__columns + p {
+  margin-top: 1.25em;
+}
+
+/* An embedded PDF viewer (inside a collapsible). Its fallback content only shows
+   where the browser can't display PDFs inline, which is most phones. */
+.pdf-embed {
+  display: block;
+  width: 100%;
+  height: 85vh;
+  max-height: 1100px;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+}
+

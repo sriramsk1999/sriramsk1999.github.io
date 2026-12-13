@@ -24,8 +24,10 @@ $(document).ready(function(){
     }
   }, 250);
   
-  // FitVids init
-  fitvids();
+  // FitVids init. It also resizes every <object>, which collapses the PDF
+  // embeds in posts to zero height (they start inside closed <details>, so
+  // FitVids measures them as 0x0), so leave those alone.
+  fitvids({ ignore: ".pdf-embed" });
 
   // Follow menu drop down
   $(".author__urls-wrapper button").on("click", function() {
