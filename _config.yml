@@ -189,7 +189,7 @@ collections:
     output: true
     permalink: /:collection/:path/
   mlmonad:
-    output: true
+    output: false
     permalink: /:collection/:path/
   portfolio:
     output: true
